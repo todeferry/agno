@@ -22,6 +22,17 @@ agentos_url = getenv("AGENTOS_URL", "http://127.0.0.1:8000")
 agentos_root = Path(__file__).resolve().parent.parent
 db = get_postgres_db()
 
+# AgentOS replaces its default origins with whatever list it is given.
+CORS_ALLOWED_ORIGINS = [
+    "http://localhost:3000",
+    "https://agno.com",
+    "https://www.agno.com",
+    "https://app.agno.com",
+    "https://os-stg.agno.com",
+    "https://os.agno.com",
+    "http://127.0.0.1:3000",
+]
+
 agent_os = AgentOS(
     db=db,
     mcp=True,
@@ -32,6 +43,7 @@ agent_os = AgentOS(
     scheduler_base_url=agentos_url,
     mcp_auth=mcp_auth(agentos_url),
     authorization=runtime_env != "dev",
+    cors_allowed_origins=CORS_ALLOWED_ORIGINS,
     manager=OSManager(
         root=agentos_root,
         model=manager_model(),

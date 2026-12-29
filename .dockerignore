@@ -39,3 +39,6 @@ tmp/
 node_modules
 package.json
 package-lock.json
+
+# Local operator console is a Compose service, not part of the API image.
+console/

@@ -1,0 +1,38 @@
+schema: spec-driven
+
+context: |
+  后续 OpenSpec 产物使用简体中文。
+  保留工具要识别的英文标题：Why、What Changes、Purpose、ADDED Requirements、Requirement、Scenario。
+  需求正文保留 MUST 或 SHALL，以便严格校验通过。
+  技术栈：Python 3.14、Agno 3.1.12、PostgreSQL。应用接线在 app/，框架行为留在 Agno。
+
+# Project context (optional)
+# This is shown to AI when creating artifacts.
+# Add your tech stack, conventions, style guides, domain knowledge, etc.
+# Example:
+#   context: |
+#     Tech stack: TypeScript, React, Node.js
+#     We use conventional commits
+#     Domain: e-commerce platform
+
+# Per-artifact rules (optional)
+# Add custom rules for specific artifacts.
+# Example:
+#   rules:
+#     proposal:
+#       - Keep proposals under 500 words
+#       - Always include a "Non-goals" section
+#     tasks:
+#       - Break tasks into chunks of max 2 hours
+
+# Per-operation guidance (optional)
+# Add advisory guidance for how apply and archive work should be conducted.
+# This is separate from artifact rules above.
+# Example:
+#   operations:
+#     apply:
+#       guidance:
+#         - Keep test summaries concise
+#     archive:
+#       guidance:
+#         - Summarize the archive outcome before finishing

@@ -81,6 +81,8 @@ tmp
 node_modules/
 package.json
 package-lock.json
+!console/package.json
+!console/package-lock.json
 
 # Optional: local PyPI creds (uncomment if you ever create it)
 # .pypirc
